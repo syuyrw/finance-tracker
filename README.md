@@ -16,12 +16,19 @@ A command-line tool for analyzing bank transaction data. Load your account histo
 
 ## Setup
 
-1. **Prepare your data**: Place your bank account history in `data/AccountHistory.csv`
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/syuyrw/finance-tracker.git
+   cd finance-tracker
+   ```
+
+2. **Prepare your data**: Place your bank account history in `data/AccountHistory.csv`
    - Expected CSV format with columns: `Post Date`, `Debit`, `Credit`, `Description`, `Classification`
    - Date format: `MM/DD/YYYY`
    - Amounts can include currency symbols and thousands separators (e.g., `$1,234.56`)
+   - **Note**: The `data/` directory is git-ignored to protect sensitive financial information
 
-2. **Run the application**:
+3. **Run the application**:
    ```bash
    python logic.py
    ```
